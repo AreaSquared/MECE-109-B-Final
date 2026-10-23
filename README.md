@@ -2,13 +2,13 @@
 Final class project for 109 B 
 
 Parts to make:
-Base
-Driving mechanism
-Middle shaft
-4x path shafts
-4x figures
+Base,
+Driving mechanism,
+Middle shaft,
+4x path shafts,
+4x figures,
 
 Key design elements:
-Bottom of path shafts need to be ball shaped
-path cannot vary in height to fast
-Fits into 4x4x2 printing allowance
+Bottom of path shafts need to be ball shaped,
+path cannot vary in height to fast,
+Fits into 4x4x2 printing allowance,
