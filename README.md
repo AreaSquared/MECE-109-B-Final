@@ -14,7 +14,7 @@ path cannot vary in height to fast,
 Fits into 4x4x2 printing allowance,
 
 Assignments:
-David: and one figurine
-Edmund: and one figurine
-Levi: and one figurine
+David: ... and one figurine
+Edmund: ... and one figurine
+Levi: ... and one figurine
 Hudson: drive bevel gear, handle, and one figurine
